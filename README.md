@@ -102,6 +102,33 @@ Below 55 | High Risk | Reject
 - Credit card risk management
 - Microfinance institutions
 
+## 📊 Project Visualizations & Results
+
+### 1. Loan Outcome Distribution
+
+![Loan Outcome](images/loan%20outcome.png)
+
+### 2. PCA and Customer Segmentation
+
+![PCA and Customer Segmentation](images/PCS%20and%20Cutomer%20Segmentation.png)
+
+### 3. Model Performance Comparison
+
+![Model Comparison](images/Model%20Comparision.png)
+
+### 4. Confusion Matrix
+
+![Confusion Matrix](images/Confusion%20Matrix.png)
+
+### 5. Risk Scoring and Decision Engine
+
+![Risk Score](images/RIsk%20Score%20.png)
+
+### 6. Final Loan Prediction Output
+
+![Loan Prediction](images/Prediction.png)
+
+
 ## 📂 Project Files
 Project Code and Output – HTML Loan_Risk_Analysis.html
 Project Presentation – PPT Smart_Loan_Risk_Presentation.pptx
